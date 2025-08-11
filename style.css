@@ -1,0 +1,63 @@
+/* General Page Styling */
+body {
+    background: linear-gradient(to right, #f6d365, #fda085);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    height: 100vh;
+    padding: 40px 20px;
+    margin: 0;
+}
+
+/* Input Field */
+.user-input {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    width: 250px;
+    font-size: 16px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Search Button */
+.button {
+    padding: 12px 24px;
+    background-color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.button:hover {
+    background-color: #ffd6a5;
+}
+
+/* Weather Info Section */
+.weather-info {
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 16px;
+    padding: 30px 40px;
+    margin-top: 30px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    width: 280px;
+}
+
+.weather-info p {
+    margin: 10px 0;
+    font-size: 18px;
+    color: #333;
+}
+
+/* Weather Icon */
+.icon {
+    width: 100px;
+    height: 100px;
+    margin-top: 10px;
+}
